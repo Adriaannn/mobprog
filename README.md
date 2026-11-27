@@ -14,3 +14,6 @@ I will ensure that my development tools and dependencies are always updated and 
 
 5.What practices will you follow to make future Flutter development easier?
 I plan to organize my project files properly, maintain consistent SDK configurations, and keep track of important setup procedures. I will also document any errors I encounter and their solutions so that troubleshooting will be easier in future projects.
+
+## Lab Activity 1: Discussion
+To integrate `Image` into `newsfeed_card.dart` dynamically, `NewsFeedCard` accepts `hasImage` (a `bool`) and an optional `imagePath` (`String?`). Inside `_buildPostImage()`, when `hasImage` is `false`, the widget returns a minimal `SizedBox(height: ScreenUtil().setHeight(1))` so text-only posts do not reserve image space. When `hasImage` is `true`, it checks `imagePath`: if provided, it renders either `Image.network` (for URLs) or `Image.asset` (for local assets) wrapped in `ClipRRect` with `BoxFit.cover` and an `errorBuilder` fallback to `Placeholder()`; if `imagePath` is omitted, it falls back to `Placeholder()`. This keeps the card layout clean and adaptable whether a post includes an image or not.
