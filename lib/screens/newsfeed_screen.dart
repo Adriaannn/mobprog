@@ -10,7 +10,7 @@ class NewsFeedScreen extends StatelessWidget {
       children: const [
         NewsFeedCard(
           userName: 'Ako si Man',
-          postContent: 'Kamusta',
+          postContent: 'Bleh',
           numOfLikes: 100,
           avatarPath: 'assets/images/avatar1.png',
           date: 'October 11',
