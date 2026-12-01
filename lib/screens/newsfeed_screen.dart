@@ -107,7 +107,7 @@ class NewsFeedScreen extends StatelessWidget {
       postContent: 'Sinampal ako ni Tito?!?! Like does he not see that I am the KING?!?!?!?!',
       numOfLikes: 142,
       hasImage: true,
-      imagePath: 'assets/images/jpffrey.png',
+      imagePath: 'assets/images/joffrey.png',
       date: 'December 10',
     ),
   ];
